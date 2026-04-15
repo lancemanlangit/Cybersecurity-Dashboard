@@ -1,0 +1,71 @@
+:root {
+  --text: #5d6172;
+  --text-h: #111827;
+  --text-muted: #6b7280;
+  --bg: #f7f8fc;
+  --panel-bg: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --border: rgba(15, 23, 42, 0.08);
+  --accent: #7c3aed;
+  --success: #16a34a;
+  --danger: #dc2626;
+  --shadow: rgba(15, 23, 42, 0.08) 0 20px 40px -24px;
+  --card-shadow: rgba(15, 23, 42, 0.12) 0 24px 80px -38px;
+  --sans: Inter, system-ui, sans-serif;
+  --heading: Inter, system-ui, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color-scheme: light;
+  color: var(--text);
+  background: linear-gradient(180deg, #eef2ff 0%, #f7f8fc 100%);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #d1d5db;
+    --text-h: #f8fafc;
+    --text-muted: #9ca3af;
+    --bg: #0f172a;
+    --panel-bg: #111827;
+    --card-bg: rgba(17, 24, 39, 0.88);
+    --border: rgba(148, 163, 184, 0.2);
+    --shadow: rgba(15, 23, 42, 0.5) 0 20px 40px -24px;
+    --card-shadow: rgba(15, 23, 42, 0.6) 0 24px 80px -38px;
+  }
+}
